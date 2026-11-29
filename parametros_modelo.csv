@@ -1,0 +1,23 @@
+variable,distribucion,parametro,valor,unidad
+Distancia,Uniforme,a,0,km
+Distancia,Uniforme,b,250,km
+Velocidad,Uniforme,a,30,km/h
+Velocidad,Uniforme,b,110,km/h
+Temperatura,Uniforme,a,-5,°C
+Temperatura,Uniforme,b,35,°C
+Error aleatorio,Normal,mu,0,kWh/100 km
+Error aleatorio,Normal,sigma,0.8,kWh/100 km
+Binomial,Binomial,n,100,trayectos
+Binomial,Binomial,p,0.1056,probabilidad
+Simulación,General,n,100,trayectos
+Simulación,General,semilla,42,sin unidad
+Consumo,Modelo,C_ref,19,kWh/100 km
+Consumo,Modelo,v_ref,60,km/h
+Consumo,Modelo,coef_velocidad,0.035,kWh/100 km por km/h
+Consumo,Modelo,T_ref,20,°C
+Consumo,Modelo,coef_temperatura,0.08,kWh/100 km por °C
+Batería,Modelo,C0,75,kWh
+Batería,Modelo,degradacion,0.0002,por ciclo
+Contraste,t de Student,alpha,0.05,nivel de significación
+Contraste,t de Student,mu0,19,kWh/100 km
+Contraste,t de Student,alternativa,mayor,unilateral
