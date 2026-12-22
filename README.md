@@ -1,4 +1,4 @@
 # AB_UNIT4002_VDG
-En este repositorio se encuentra una copia del programa en Python, ejecutado desde Google Colab, utilizado para la creación del dataset y su posterior análisis matemático.
+En este repositorio se encuentran las copias de los programas en Python, ejecutados desde Google Colab, utilizados para la creación del dataset y su posterior análisis matemático, y la comprobación de los resultados de la suma de ondas sinusoidales y sus representaciones gráficas.
 
-Para poder observar el procedimiento, solo hay que abrir el documento de Google Colab, y ejecutar cada uno de los bloques de comandos en orden. Cada vez que se ejecute el código, los datos serán distintos, por lo que las tablas, los cálculos y los gráficos correspondientes a los datos de cada ejecución, también lo serán.
+Para poder observar los distintos procedimientos, solo hay que abrir el documento de Google Colab deseado, y ejecutar cada uno de los bloques de comandos en orden, o darle al botón "Ejecutar todo"/"Run all" para ejecutar todos de una sola vez. Cada vez que se ejecute el código, los datos serán distintos en el caso del documento "Simulación_y_análisis_estadístico_del_consumo_energético_de_un_vehículo_eléctrico.ipynb", por lo que las tablas, los cálculos y los gráficos correspondientes a los datos de cada ejecución de dicho archivo, también lo serán.
